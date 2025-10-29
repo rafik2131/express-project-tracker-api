@@ -1,0 +1,31 @@
+{
+  "name": "express-mongodb-modular-api",
+  "version": "1.0.0",
+  "description": "Modular REST API with Express, MongoDB, Auth, and Role-based Authorization",
+  "type": "module",
+  "main": "src/main.js",
+  "scripts": {
+    "dev": "node --watch src/main.js",
+    "start": "node src/main.js"
+  },
+  "imports": {
+    "#@/*": "./src/*"
+  },
+  "keywords": [
+    "express",
+    "mongodb",
+    "rest-api",
+    "authentication",
+    "authorization"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.18.2",
+    "mongoose": "^8.0.3",
+    "jsonwebtoken": "^9.0.2",
+    "bcryptjs": "^2.4.3",
+    "dotenv": "^16.3.1"
+  }
+}
+
